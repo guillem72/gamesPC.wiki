@@ -30,5 +30,8 @@ Per a cada gènere (en columnes) i any (en files) hi ha les vendes. També hi ha
 #### games1.csv
 Hi ha les vendes per a cada gènere (en columnes) i cada any i plataforma (dues primeres files). Els anys van des de 1980 fins a 2016 però s'han agrupat 1980-1994
 
+#### res.csv
+En aquest fitxer hi ha, per a cada línia, la plataforma, l'any en que començen a llançar-se jocs, l'últim any en que s'enllancen i el gènere més popular d'aquell any
+
 ## Autor
 Guillem LLuch Moll
