@@ -23,11 +23,12 @@ Hi ha tota la resta del codi, emprat per fer el doc.pdf
 
 
 ### outputs
-#### games.csv
 
+#### gamesg1.csv
+Per a cada gènere (en columnes) i any (en files) hi ha les vendes. També hi ha una columna amb la suma total de vendes. Els anys van des de 1980 fins a 2016 però s'han agrupat 1980-1994.
 
-
-### 
+#### games1.csv
+Hi ha les vendes per a cada gènere (en columnes) i cada any i plataforma (dues primeres files). Els anys van des de 1980 fins a 2016 però s'han agrupat 1980-1994
 
 ## Autor
 Guillem LLuch Moll
